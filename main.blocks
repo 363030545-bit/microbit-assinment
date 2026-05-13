@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="@l9no09+@o(],KNZuDW;">lightsOn</variable></variables><block type="device_button_event" id="qgZ*ktuFOFURJb,S$+bS" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_print_message" id="FZ`#2@yEuIVL:|VEu5{m"><value name="text"><shadow type="text" id="JmebduO}}c@,HKJ:qQ-V"><field name="TEXT">start</field></shadow></value></block></statement></block><block type="device_button_event" id="^iW1N@Zg2fOQI.z*j~KP" x="-1" y="130"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="P;CknV7J.ko%aeV4ic@@"><field name="LEDS">`
+        # . # . # 
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        # . # . #
+        `</field><next><block type="device_show_leds" id="(cAWDlXP5N5{L~B7n*2V"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></statement></block><block type="device_button_event" id="+/L0KmP7/J2J?J2.H8;Q" x="-4" y="660"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_print_message" id="uFahiDHE-w1{Knb?(=Ia"><value name="text"><shadow type="text" id="x5I%Ei?c5OgQ#OGhS?^="><field name="TEXT">Mohamed and jaxton</field></shadow></value><next><block type="device_pause" id="qJZTX3/v.9;])JCBUvW^"><value name="pause"><shadow type="timePicker" id=";Y?E|HJuHuzJ$4Qqxq]l"><field name="ms">100</field></shadow></value><next><block type="music_playable_play" id="}d_z.b.H5/VCE|d3%99?"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="R:MRSnNd/dG6,/XWT6b+"><value name="melody"><shadow type="melody_editor" id="($gobihe]_rUZQbC6Ft:"><field name="melody">"A G F E E F G A "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="64@OVFRR?#jGu,9FRnS="><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value><next><block type="device_show_leds" id="m)B9qC*YN]1dn|VLWE?."><field name="LEDS">`
+        # . # . # 
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        # . # . #
+        `</field></block></next></block></next></block></next></block></statement></block><block type="pxt-on-start" id="7F#:]t5S(,ptg/+|OiS^" x="-5" y="1128"><statement name="HANDLER"><block type="input_set_sound_threshold" id="|Xj}5B{5%hf.@^l`W*[Q"><field name="sound">SoundThreshold.Loud</field><value name="value"><shadow type="math_number_minmax" id="YLe]#u*WW5+1Y+EDk)l)"><mutation min="0" max="255" label="Threshold" precision="0"></mutation><field name="SLIDER">200</field></shadow></value></block></statement></block><block type="input_on_sound" id="a]~$s-v+hOUg.5iZiNyB" x="-5" y="1259"><field name="sound">DetectedSound.Loud</field><statement name="HANDLER"><block type="variables_set" id="Q`zUhyo+4fe8N}~2`H%I"><field name="VAR" id="@l9no09+@o(],KNZuDW;">lightsOn</field><value name="VALUE"><shadow type="math_number" id=".!X%or-Y(RJLrteK=[Pf"><field name="NUM">0</field></shadow><block type="logic_negate" id="qCcbWj],tW:Z_P[|9#R["><value name="BOOL"><block type="variables_get" id="dgmKjIYH?fj_,,55k}b:"><field name="VAR" id="@l9no09+@o(],KNZuDW;">lightsOn</field></block></value></block></value><next><block type="controls_if" id="{^EoAv~,(1Ztrj0*b3m|"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="VasRWAt./hnKKl(P#rLZ"><field name="BOOL">TRUE</field></shadow><block type="variables_get" id="U-mAQ,C}H*WnBnowkW^]"><field name="VAR" id="@l9no09+@o(],KNZuDW;">lightsOn</field></block></value><statement name="DO0"><block type="device_show_leds" id="V!^JJW|Q,qx,M0H|UiX["><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . # . # 
+        # . . . # 
+        # # # # #
+        `</field></block></statement><statement name="ELSE"><block type="device_clear_display" id="+k8~//OB5d6^Je?Nz5kz"></block></statement></block></next></block></statement></block></xml>
